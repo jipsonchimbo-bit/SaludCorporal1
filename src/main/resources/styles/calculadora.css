@@ -1,0 +1,93 @@
+.ventana {
+    -fx-background-color: #FFFFFF;
+    -fx-font-family: "Segoe UI";
+}
+
+.tarjeta {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 0;
+    -fx-effect: null;
+}
+
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #496C89;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #718096;
+}
+
+.campo-titulo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495E;
+}
+
+.text-field {
+    -fx-background-color: linear-gradient(
+        to right, #DFEAF3, #B2C8DC);
+    -fx-background-radius: 30px;
+    -fx-text-fill: #34495E;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 18px;
+    -fx-highlight-fill: #749AB8;
+    -fx-highlight-text-fill: white;
+}
+
+.text-field:focused {
+    -fx-effect: dropshadow(gaussian,
+        rgba(116,154,184,0.35), 10, 0, 0, 0);
+}
+
+.boton-calcular {
+    -fx-background-color: linear-gradient(
+        to right, #749AB8, #496C89);
+    -fx-background-radius: 30px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.boton-calcular:hover {
+    -fx-background-color: linear-gradient(
+        to right, #668BA8, #3B5973);
+}
+
+.boton-limpiar {
+    -fx-background-color: transparent;
+    -fx-border-color: #749AB8;
+    -fx-border-radius: 30px;
+    -fx-background-radius: 30px;
+    -fx-text-fill: #496C89;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+}
+
+.boton-limpiar:hover {
+    -fx-background-color: #DFEAF3;
+}
+
+.resultado {
+    -fx-background-color: #EDF3F8;
+    -fx-background-radius: 15px;
+    -fx-padding: 12px;
+}
+
+.valor-imc {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #496C89;
+}
+
+.estado {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #496C89;
+}

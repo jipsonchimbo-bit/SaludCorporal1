@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="ec.edu.espoch.saludcorporal.controller.interfaz.CalculadoraController"
+           styleClass="ventana">
+
+    <VBox alignment="CENTER"
+          spacing="15"
+          maxWidth="330"
+          maxHeight="510"
+          styleClass="tarjeta">
+
+        <padding>
+            <Insets top="25" right="30"
+                    bottom="25" left="30"/>
+        </padding>
+
+        <Label text="SaludCorporal"
+               styleClass="titulo"/>
+
+        <Label text="Calculadora de IMC"
+               styleClass="subtitulo"/>
+
+        <VBox spacing="6">
+
+            <Label text="Peso (kg)"
+                   styleClass="campo-titulo"/>
+
+            <TextField fx:id="campoPeso"/>
+
+        </VBox>
+
+        <VBox spacing="6">
+
+            <Label text="Estatura (m)"
+                   styleClass="campo-titulo"/>
+
+            <TextField fx:id="campoAltura"/>
+
+        </VBox>
+
+        <Button text="Calcular IMC"
+                onAction="#onCalcularImc"
+                prefWidth="220"
+                styleClass="boton-calcular">
+
+            <VBox.margin>
+                <Insets top="20"/>
+            </VBox.margin>
+
+        </Button>
+
+        <Button text="Limpiar"
+                onAction="#onLimpiarCampos"
+                prefWidth="220"
+                styleClass="boton-limpiar"/>
+
+        <VBox alignment="CENTER"
+              spacing="5"
+              styleClass="resultado">
+
+            <Label text="Tu índice de masa corporal"
+                   styleClass="subtitulo"/>
+
+            <Label fx:id="etiquetaResultado"
+                   text="---"
+                   styleClass="valor-imc"/>
+
+            <Label fx:id="etiquetaEstado"
+                   text=""
+                   styleClass="estado"/>
+
+        </VBox>
+
+    </VBox>
+
+</StackPane>
